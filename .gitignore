@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Raw data is not redistributed - see data/README.md
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# OS and editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Build and scratch
+*.log
+scratch/
+tmp/

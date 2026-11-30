@@ -1,0 +1,32 @@
+{
+  "Mirpur": {
+    "survivors": [
+      "ens_top4",
+      "ens_ridge_cat_xgb",
+      "ens_ridge_cat",
+      "pooled_cat",
+      "tuned_ridge",
+      "tuned_xgb",
+      "ridge_full",
+      "tuned_cat",
+      "ens_ridge_hybstl",
+      "deep_mlp"
+    ],
+    "eliminated": []
+  },
+  "Gulshan": {
+    "survivors": [
+      "ridge_full",
+      "tuned_ridge",
+      "deep_mlp",
+      "ens_ridge_hybstl",
+      "ens_ridge_cat",
+      "ens_ridge_cat_xgb",
+      "spline_with_lags",
+      "ens_top4",
+      "sarimax",
+      "tuned_xgb"
+    ],
+    "eliminated": []
+  }
+}

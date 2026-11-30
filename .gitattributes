@@ -1,0 +1,14 @@
+# Normalise line endings so the repo is identical on Windows, macOS and Linux
+* text=auto eol=lf
+
+*.ipynb  text eol=lf
+*.py     text eol=lf
+*.md     text eol=lf
+*.csv    text eol=lf
+*.tex    text eol=lf
+*.json   text eol=lf
+
+*.pdf      binary
+*.png      binary
+*.parquet  binary
+*.xlsx     binary

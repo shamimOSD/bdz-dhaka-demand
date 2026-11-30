@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Block-level attribution from three channels, exogenous blocks only (LAG excluded, shares renormalised). Exact Shapley is over out-of-sample MAE reduction; TreeSHAP and ridge coefficients are in-sample magnitudes.}
+\label{tab:T4_block_attribution}
+\begin{tabular}{llrrr}
+\toprule
+zone & block & exact\_Shapley & TreeSHAP & ridge\_coef \\
+\midrule
+Gulshan & INT & 36.3300 & 7.2200 & 5.8200 \\
+Gulshan & CAL & 31.6300 & 28.0500 & 27.0100 \\
+Gulshan & WX & 15.2200 & 55.6200 & 59.2800 \\
+Gulshan & HIJ & 14.8800 & 7.8700 & 4.6400 \\
+Gulshan & DIS & 1.9400 & 1.2500 & 3.2400 \\
+Mirpur & WX & 35.2300 & 68.0300 & 64.5500 \\
+Mirpur & INT & 25.1200 & 7.8600 & 6.6200 \\
+Mirpur & HIJ & 22.5600 & 12.4700 & 12.7600 \\
+Mirpur & CAL & 15.7200 & 11.6200 & 15.8900 \\
+Mirpur & DIS & 1.3700 & 0.0000 & 0.1700 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both this repository and the dataset DOI below."
+title: "Occupancy, Not Weather: What Separates Residential from Commercial Electricity Demand in Dhaka"
+authors:
+  - family-names: "Abdullah"
+    given-names: "Sadat Islam"
+    affiliation: "Bangladesh University of Business and Technology"
+license: MIT
+repository-code: "https://github.com/shamimOSD/bdz-dhaka-demand"
+references:
+  - type: data
+    title: "A multi-feature dataset of daily electricity demand for Mirpur and Gulshan zones of Dhaka, Bangladesh"
+    doi: "10.17632/3crvdfyvvp.1"

@@ -1,0 +1,7 @@
+block,G_fixed_%,M_fixed_%,diff_fixed_pp,G_tuned_%,M_tuned_%,diff_tuned_pp,sign_stable,ratio_meaningful,ratio_fixed,ratio_tuned
+CAL,7.1,-7.62,14.72,3.74,-6.04,9.78,yes,no,,
+DIS,3.61,1.08,2.53,3.42,0.46,2.96,yes,no,,
+HIJ,13.08,17.3,-4.22,13.94,13.04,0.9,NO,yes,0.76,1.07
+INT,3.36,-0.4,3.76,2.22,-0.3,2.52,yes,no,,
+LAG,26.13,30.42,-4.29,18.23,24.78,-6.55,yes,yes,0.86,0.74
+WX,18.45,12.05,6.4,8.74,9.34,-0.6,NO,yes,1.53,0.94

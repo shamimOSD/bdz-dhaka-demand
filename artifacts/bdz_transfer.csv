@@ -1,0 +1,5 @@
+train_on,test_on,MASE
+Mirpur,Mirpur,0.3793
+Mirpur,Gulshan,0.6441
+Gulshan,Mirpur,0.5816
+Gulshan,Gulshan,0.3984

@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Block ranking under each attribution channel. The two in-sample magnitude channels agree with each other and invert the ranking given by the exact out-of-sample Shapley decomposition.}
+\label{tab:T4b_attribution_ranks}
+\begin{tabular}{llrrrrrr}
+\toprule
+zone & block & exact\_Shapley & exact\_Shapley\_rank & TreeSHAP & TreeSHAP\_rank & ridge\_coef & ridge\_coef\_rank \\
+\midrule
+Gulshan & INT & 36.3300 & 1 & 7.2200 & 4 & 5.8200 & 3 \\
+Gulshan & CAL & 31.6300 & 2 & 28.0500 & 2 & 27.0100 & 2 \\
+Gulshan & WX & 15.2200 & 3 & 55.6200 & 1 & 59.2800 & 1 \\
+Gulshan & HIJ & 14.8800 & 4 & 7.8700 & 3 & 4.6400 & 4 \\
+Gulshan & DIS & 1.9400 & 5 & 1.2500 & 5 & 3.2400 & 5 \\
+Mirpur & WX & 35.2300 & 1 & 68.0300 & 1 & 64.5500 & 1 \\
+Mirpur & INT & 25.1200 & 2 & 7.8600 & 4 & 6.6200 & 4 \\
+Mirpur & HIJ & 22.5600 & 3 & 12.4700 & 2 & 12.7600 & 3 \\
+Mirpur & CAL & 15.7200 & 4 & 11.6200 & 3 & 15.8900 & 2 \\
+Mirpur & DIS & 1.3700 & 5 & 0.0000 & 5 & 0.1700 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}

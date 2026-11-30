@@ -1,0 +1,37 @@
+zone,loss,model,vs,DM,p,n,verdict
+Mirpur,abs,ens_top4,tuned_ridge,-0.83,0.40818,139,tie
+Mirpur,abs,ens_ridge_cat_xgb,tuned_ridge,-0.92,0.35929,139,tie
+Mirpur,abs,ens_ridge_cat,tuned_ridge,-0.482,0.63055,139,tie
+Mirpur,abs,pooled_cat,tuned_ridge,-0.14,0.88883,139,tie
+Mirpur,abs,tuned_xgb,tuned_ridge,0.053,0.95787,139,tie
+Mirpur,abs,ridge_full,tuned_ridge,1.183,0.23877,139,tie
+Mirpur,abs,tuned_cat,tuned_ridge,0.442,0.65925,139,tie
+Mirpur,abs,ens_ridge_hybstl,tuned_ridge,1.265,0.20814,139,tie
+Mirpur,abs,deep_mlp,tuned_ridge,1.197,0.23326,139,tie
+Mirpur,sq,ens_top4,tuned_ridge,-0.764,0.44595,139,tie
+Mirpur,sq,ens_ridge_cat_xgb,tuned_ridge,-0.982,0.32783,139,tie
+Mirpur,sq,ens_ridge_cat,tuned_ridge,-0.883,0.37878,139,tie
+Mirpur,sq,pooled_cat,tuned_ridge,0.528,0.59845,139,tie
+Mirpur,sq,tuned_xgb,tuned_ridge,0.48,0.63181,139,tie
+Mirpur,sq,ridge_full,tuned_ridge,1.004,0.31706,139,tie
+Mirpur,sq,tuned_cat,tuned_ridge,0.265,0.79179,139,tie
+Mirpur,sq,ens_ridge_hybstl,tuned_ridge,1.237,0.21807,139,tie
+Mirpur,sq,deep_mlp,tuned_ridge,0.736,0.46309,139,tie
+Gulshan,abs,ridge_full,tuned_ridge,-0.285,0.7764,139,tie
+Gulshan,abs,deep_mlp,tuned_ridge,0.658,0.51151,139,tie
+Gulshan,abs,ens_ridge_hybstl,tuned_ridge,1.029,0.30536,139,tie
+Gulshan,abs,ens_ridge_cat,tuned_ridge,2.538,0.01227,139,ref better
+Gulshan,abs,ens_ridge_cat_xgb,tuned_ridge,2.653,0.00892,139,ref better
+Gulshan,abs,spline_with_lags,tuned_ridge,1.37,0.173,139,tie
+Gulshan,abs,ens_top4,tuned_ridge,2.765,0.00648,139,ref better
+Gulshan,abs,sarimax,tuned_ridge,1.376,0.17102,139,tie
+Gulshan,abs,tuned_xgb,tuned_ridge,2.845,0.00512,139,ref better
+Gulshan,sq,ridge_full,tuned_ridge,-0.134,0.89388,139,tie
+Gulshan,sq,deep_mlp,tuned_ridge,0.524,0.60079,139,tie
+Gulshan,sq,ens_ridge_hybstl,tuned_ridge,1.647,0.10183,139,tie
+Gulshan,sq,ens_ridge_cat,tuned_ridge,2.243,0.02648,139,ref better
+Gulshan,sq,ens_ridge_cat_xgb,tuned_ridge,2.041,0.04315,139,ref better
+Gulshan,sq,spline_with_lags,tuned_ridge,1.115,0.26673,139,tie
+Gulshan,sq,ens_top4,tuned_ridge,2.185,0.03059,139,ref better
+Gulshan,sq,sarimax,tuned_ridge,1.56,0.1211,139,tie
+Gulshan,sq,tuned_xgb,tuned_ridge,2.491,0.01393,139,ref better

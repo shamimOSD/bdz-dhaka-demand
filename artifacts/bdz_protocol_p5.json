@@ -1,0 +1,30 @@
+{
+  "phase": 5,
+  "task": "one-step-ahead daily forecast, 28-day blocks e evaluate",
+  "splitter": {
+    "type": "expanding-window rolling origin",
+    "initial_train": 300,
+    "horizon": 28,
+    "warmup_dropped": 14,
+    "n_folds": 10,
+    "total_test_days": 280
+  },
+  "primary_metric": "MASE (seasonal naive m=7, in-sample train denominator)",
+  "secondary_metrics": [
+    "MAE",
+    "RMSE",
+    "MAPE",
+    "R2"
+  ],
+  "aggregation": "fold ar seed er upor mean +- SD",
+  "seasons": "Winter DJF | Pre-monsoon MAM | Monsoon JJAS | Post-monsoon ON",
+  "bootstrap": "date-clustered block bootstrap, block=14 din (row na, date resample)",
+  "n_features_forecaster": 65,
+  "n_features_attribution": 47,
+  "dropped_features": [
+    "tariff_step",
+    "internet_blackout",
+    "curfew",
+    "post_disruption"
+  ]
+}

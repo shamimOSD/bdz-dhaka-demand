@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Cross-zone comparison of leave-one-block-out degradation. The reported statistic is the percentage-point difference (Gulshan minus Mirpur), which is defined whatever the signs. A ratio is shown only where both zones degrade by more than 2 percent, since a ratio of opposite-signed or near-zero quantities is not interpretable. sign_stable reports whether the direction of the cross-zone difference survives re-tuning alpha.}
+\label{tab:T3b_ablation_zone_ratio}
+\begin{tabular}{lrrrrrrllrr}
+\toprule
+block & G\_fixed\_\% & M\_fixed\_\% & diff\_fixed\_pp & G\_tuned\_\% & M\_tuned\_\% & diff\_tuned\_pp & sign\_stable & ratio\_meaningful & ratio\_fixed & ratio\_tuned \\
+\midrule
+CAL & 7.1000 & -7.6200 & 14.7200 & 3.7400 & -6.0400 & 9.7800 & yes & no & NaN & NaN \\
+DIS & 3.6100 & 1.0800 & 2.5300 & 3.4200 & 0.4600 & 2.9600 & yes & no & NaN & NaN \\
+HIJ & 13.0800 & 17.3000 & -4.2200 & 13.9400 & 13.0400 & 0.9000 & NO & yes & 0.7600 & 1.0700 \\
+INT & 3.3600 & -0.4000 & 3.7600 & 2.2200 & -0.3000 & 2.5200 & yes & no & NaN & NaN \\
+LAG & 26.1300 & 30.4200 & -4.2900 & 18.2300 & 24.7800 & -6.5500 & yes & yes & 0.8600 & 0.7400 \\
+WX & 18.4500 & 12.0500 & 6.4000 & 8.7400 & 9.3400 & -0.6000 & NO & yes & 1.5300 & 0.9400 \\
+\bottomrule
+\end{tabular}
+\end{table}

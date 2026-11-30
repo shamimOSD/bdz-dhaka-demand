@@ -1,0 +1,309 @@
+{
+  "project": "Zone-level daily electricity demand, Mirpur and Gulshan (DESCO)",
+  "generated": "2026-11-30 17:26:26.044776+06:00",
+  "data_source": {
+    "doi": "10.17632/3crvdfyvvp.1",
+    "note": "Mendeley Data; 597 daily records per zone, 1 Jan 2024 - 19 Aug 2025"
+  },
+  "protocol": {
+    "folds": 10,
+    "clean_folds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "horizon_days": 28,
+    "initial_train": 300,
+    "seasonal_m": 7,
+    "metric": "MASE, Hyndman in-sample seasonal-naive denominator"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "statsmodels": "0.15.0",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.0",
+    "prophet": "1.5.0"
+  },
+  "notebooks": [
+    {
+      "phase": "P0",
+      "title": "BDZ-P0 Setup and Data Check",
+      "purpose": "raw data load, schema check"
+    },
+    {
+      "phase": "P1",
+      "title": "BDZ-P1 Data Audit",
+      "purpose": "date-format verification, 6 fixes, zone identity"
+    },
+    {
+      "phase": "P2",
+      "title": "BDZ-P2 EDA",
+      "purpose": "ACF, fitted balance points, event effects"
+    },
+    {
+      "phase": "P3",
+      "title": "BDZ-P3 External Data",
+      "purpose": "Open-Meteo merge, holiday decontamination"
+    },
+    {
+      "phase": "P4",
+      "title": "BDZ-P4 Features",
+      "purpose": "74-column feature matrix, leakage test"
+    },
+    {
+      "phase": "P5",
+      "title": "BDZ-P5 Validation Harness",
+      "purpose": "rolling-origin folds, MASE, naive floor"
+    },
+    {
+      "phase": "P6",
+      "title": "BDZ-P6 Baselines",
+      "purpose": "baseline ladder, lag-free vs lag-bearing"
+    },
+    {
+      "phase": "P7",
+      "title": "BDZ-P7 Tree Models",
+      "purpose": "Optuna tuning, clean-fold separation"
+    },
+    {
+      "phase": "P8",
+      "title": "BDZ-P8 Hybrid and Deep",
+      "purpose": "hybrids, Prophet variants, MLP, BiLSTM"
+    },
+    {
+      "phase": "P9",
+      "title": "BDZ-P9 Statistics and Ablation",
+      "purpose": "DM, MCS, bootstrap, ablation, transfer"
+    },
+    {
+      "phase": "P10",
+      "title": "BDZ-P10 SHAP Attribution",
+      "purpose": "block Shapley, TreeSHAP, Route C, splines"
+    },
+    {
+      "phase": "P11",
+      "title": "BDZ-P11 Demo",
+      "purpose": "figures, tables, reproducibility package"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "bdz_ablation.csv",
+      "bytes": 1302,
+      "sha256_16": "bae00d6a09dace5d"
+    },
+    {
+      "file": "bdz_ablation_tuned_alpha.csv",
+      "bytes": 1446,
+      "sha256_16": "62f011db082c3f3b"
+    },
+    {
+      "file": "bdz_best_params.json",
+      "bytes": 1395,
+      "sha256_16": "72b4ad44eb52296f"
+    },
+    {
+      "file": "bdz_block_shapley.csv",
+      "bytes": 954,
+      "sha256_16": "06d678f558dfdbf2"
+    },
+    {
+      "file": "bdz_bootstrap_ci.csv",
+      "bytes": 890,
+      "sha256_16": "63fe9a46d509c5f7"
+    },
+    {
+      "file": "bdz_coef_shared_Gulshan.csv",
+      "bytes": 3285,
+      "sha256_16": "a7cd4a0370506f9d"
+    },
+    {
+      "file": "bdz_coef_shared_Mirpur.csv",
+      "bytes": 3209,
+      "sha256_16": "9d1181daef719190"
+    },
+    {
+      "file": "bdz_coef_tuned_Gulshan.csv",
+      "bytes": 3191,
+      "sha256_16": "eec6f4a3850a6c70"
+    },
+    {
+      "file": "bdz_coef_tuned_Mirpur.csv",
+      "bytes": 3145,
+      "sha256_16": "64bbe46a1668d6f5"
+    },
+    {
+      "file": "bdz_dm_tests.csv",
+      "bytes": 2153,
+      "sha256_16": "e727d1b9605d066d"
+    },
+    {
+      "file": "bdz_feature_dictionary.csv",
+      "bytes": 935,
+      "sha256_16": "62ddb3dc05b1e706"
+    },
+    {
+      "file": "bdz_feature_sets.json",
+      "bytes": 3412,
+      "sha256_16": "697fda8423bbea5f"
+    },
+    {
+      "file": "bdz_features_v1.parquet",
+      "bytes": 210624,
+      "sha256_16": "0e81048d958d2c8d"
+    },
+    {
+      "file": "bdz_harness.py",
+      "bytes": 5850,
+      "sha256_16": "a4ec3a8c735898f8"
+    },
+    {
+      "file": "bdz_mcs.json",
+      "bytes": 559,
+      "sha256_16": "46f0736181a8c7c4"
+    },
+    {
+      "file": "bdz_mcs_all.json",
+      "bytes": 1985,
+      "sha256_16": "33e3b64ff469aab9"
+    },
+    {
+      "file": "bdz_metrics_naive.parquet",
+      "bytes": 8556,
+      "sha256_16": "9609070823417e6c"
+    },
+    {
+      "file": "bdz_metrics_p8.parquet",
+      "bytes": 52978,
+      "sha256_16": "d7b919048268e4a3"
+    },
+    {
+      "file": "bdz_partial_rh_mean.csv",
+      "bytes": 721,
+      "sha256_16": "9981ed46a0f8fe78"
+    },
+    {
+      "file": "bdz_partial_temp_avg_c.csv",
+      "bytes": 727,
+      "sha256_16": "243825a4c81088ab"
+    },
+    {
+      "file": "bdz_preds_naive.parquet",
+      "bytes": 17349,
+      "sha256_16": "6f365ba972774b8e"
+    },
+    {
+      "file": "bdz_preds_p8.parquet",
+      "bytes": 290262,
+      "sha256_16": "4922569a93039482"
+    },
+    {
+      "file": "bdz_protocol_p5.json",
+      "bytes": 811,
+      "sha256_16": "72a5503d6d667d03"
+    },
+    {
+      "file": "bdz_report_p8_all.csv",
+      "bytes": 3376,
+      "sha256_16": "d86ff65c77eb55cf"
+    },
+    {
+      "file": "bdz_report_p8_clean.csv",
+      "bytes": 3370,
+      "sha256_16": "957ffa9e96285a30"
+    },
+    {
+      "file": "bdz_routeC_base_sens.csv",
+      "bytes": 514,
+      "sha256_16": "97910e21dfa41243"
+    },
+    {
+      "file": "bdz_routeC_clean.csv",
+      "bytes": 1145,
+      "sha256_16": "b8ef301b560fa591"
+    },
+    {
+      "file": "bdz_routeC_coef.csv",
+      "bytes": 1146,
+      "sha256_16": "8cc8909bf5aa7270"
+    },
+    {
+      "file": "bdz_routeC_coef_WA.csv",
+      "bytes": 868,
+      "sha256_16": "bc1285d62e6a0ec4"
+    },
+    {
+      "file": "bdz_routeC_coef_WB.csv",
+      "bytes": 791,
+      "sha256_16": "88ac2fcf0edab72b"
+    },
+    {
+      "file": "bdz_routeC_final.csv",
+      "bytes": 1088,
+      "sha256_16": "2c2a650b08dde41e"
+    },
+    {
+      "file": "bdz_season_mape_clean.csv",
+      "bytes": 742,
+      "sha256_16": "207ee9be5f62b82f"
+    },
+    {
+      "file": "bdz_season_naive.csv",
+      "bytes": 1742,
+      "sha256_16": "dc47437216151f18"
+    },
+    {
+      "file": "bdz_spread_series.csv",
+      "bytes": 19015,
+      "sha256_16": "cf163f7cf52588fd"
+    },
+    {
+      "file": "bdz_summary_naive.csv",
+      "bytes": 697,
+      "sha256_16": "5125fe108b7e9f5a"
+    },
+    {
+      "file": "bdz_transfer.csv",
+      "bytes": 110,
+      "sha256_16": "f5c9d7d6dc76ad3e"
+    },
+    {
+      "file": "bdz_transfer_scaled_errors.csv",
+      "bytes": 12335,
+      "sha256_16": "b5f5f896a563a5a9"
+    },
+    {
+      "file": "bdz_treeshap.csv",
+      "bytes": 14287,
+      "sha256_16": "d58caa16e115a38a"
+    }
+  ],
+  "figures": [
+    "fig1_data_overview.pdf",
+    "fig2_model_comparison.pdf",
+    "fig3_block_shapley.pdf",
+    "fig4_shap_vs_exact.pdf",
+    "fig5_partial_effects.pdf",
+    "fig6_routeC.pdf",
+    "fig7_transfer.pdf"
+  ],
+  "tables": [
+    "T1_dataset.csv",
+    "T2_model_comparison.csv",
+    "T3_ablation.csv",
+    "T3b_ablation_zone_ratio.csv",
+    "T4_block_attribution.csv",
+    "T4b_attribution_ranks.csv",
+    "T5a_routeC_coefficients.csv",
+    "T5b_routeC_wald.csv"
+  ],
+  "artifact_count": 38
+}
