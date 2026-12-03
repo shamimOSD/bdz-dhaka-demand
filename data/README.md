@@ -1,6 +1,6 @@
 # Data
 
-The raw data is **not redistributed here**. Download it from the source and place
+The raw data is **redistributed here**. Download it from the source and place
 the two CSV files in this folder.
 
 ## Source
